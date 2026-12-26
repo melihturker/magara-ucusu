@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07040c">
+  <meta name="description" content="Fenerini karanlık mağarada uçur. Tek tuşla oynanan tarayıcı oyunu.">
+  <title>Mağara Uçuşu</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23120b1f'/><circle cx='16' cy='16' r='8' fill='%23ffc45c'/></svg>">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <!-- Oyunun çizildiği yüzey -->
+  <canvas id="tuval"></canvas>
+
+  <!-- Oyun sırasındaki puan -->
+  <div id="gosterge" hidden><span id="puan">0</span></div>
+
+  <!-- Üç ekran da bu kutuyu kullanır; yazılarını oyun.js doldurur -->
+  <main id="ekran">
+    <h1 id="baslik">Mağara Uçuşu</h1>
+    <p id="aciklama"></p>
+    <p id="rekor"></p>
+    <p id="eylem"></p>
+  </main>
+
+  <button id="ses" type="button" title="Kısayol: M">Ses: açık</button>
+
+  <noscript>Bu oyun için JavaScript açık olmalı.</noscript>
+  <!-- type="module": dosyaların birbirini import edebilmesini sağlar -->
+  <script type="module" src="js/oyun.js"></script>
+</body>
+</html>
